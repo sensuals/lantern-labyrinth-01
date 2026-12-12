@@ -163,4 +163,4 @@ function frame(now) {
   requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
-status.textContent = `Lantern Labyrinth, level ${run.levelIndex + 1}: ${run.plan.name}. ${run.plan.lesson}`;
+status.textContent = `Peta Malam — The Night Chart, level ${run.levelIndex + 1}: ${run.plan.name}. ${run.plan.lesson}`;

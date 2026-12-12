@@ -51,8 +51,8 @@ function drawHud(ctx, run, totalScore) {
   ctx.fillRect(0, 68, VIEW.width, 3);
   ctx.textBaseline = 'middle';
   ctx.fillStyle = SAND;
-  ctx.font = '700 25px Georgia, serif';
-  ctx.fillText('LANTERN LABYRINTH', 28, 35);
+  ctx.font = '700 21px Georgia, serif';
+  ctx.fillText('PETA MALAM · THE NIGHT CHART', 28, 35);
   ctx.font = '700 19px system-ui, sans-serif';
   const items = [
     [`LEVEL ${run.levelIndex + 1}/5`, 392],
@@ -317,6 +317,16 @@ function drawParchmentMap(ctx, run, time) {
       mark(key.cell, (x, y) => drawKeyGlyph(ctx, x, y, Math.max(10, cell), '#8a5a12'));
     }
   }
+  // The red thread of your route, stitched across the parchment chart.
+  ctx.strokeStyle = 'rgba(179,58,43,0.75)';
+  ctx.lineWidth = Math.max(1.6, cell * 0.22);
+  ctx.beginPath();
+  run.trail.forEach((i, idx) => {
+    const x = ox + (cellX(maze, i) + 0.5) * cell;
+    const y = oy + (cellY(maze, i) + 0.5) * cell;
+    if (idx === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+  });
+  ctx.stroke();
   mark(run.cell, (x, y) => {
     ctx.fillStyle = '#b33a2b';
     ctx.beginPath(); ctx.arc(x, y, Math.max(4, cell * 0.42 + Math.sin(time * 5)), 0, 7); ctx.fill();

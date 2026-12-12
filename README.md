@@ -2,7 +2,7 @@
 [![rank](https://make.fun/badge/best-maze-game-20261212-1200/sensuals/lantern-labyrinth-01/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 [![reward](https://make.fun/badge/best-maze-game-20261212-1200/sensuals/lantern-labyrinth-01/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
-# Lantern Labyrinth
+# Peta Malam — The Night Chart
 
 Five dark mazes whose parchment map fills in as you walk. Lantern oil
 shrinks with every wrong turn, bronze keys open shortcut doors, and violet
