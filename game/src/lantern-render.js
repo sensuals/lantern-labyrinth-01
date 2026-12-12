@@ -52,7 +52,7 @@ function drawHud(ctx, run, totalScore) {
   ctx.textBaseline = 'middle';
   ctx.fillStyle = SAND;
   ctx.font = '700 21px Georgia, serif';
-  ctx.fillText('PETA MALAM · THE NIGHT CHART', 28, 35);
+  ctx.fillText('PETA MALAM', 28, 35);
   ctx.font = '700 19px system-ui, sans-serif';
   const items = [
     [`LEVEL ${run.levelIndex + 1}/5`, 392],
